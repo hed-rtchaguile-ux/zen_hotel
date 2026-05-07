@@ -27,11 +27,20 @@ $role = $_SESSION['role'] ?? '';
 $base = BASE_URL;
 
 $adminLinks = [
-  ['icon'=>'⊞','label'=>'Dashboard',    'href'=>"{$base}admin/dashboard.php"],
-  ['icon'=>'⊞','label'=>'Manage Users',  'href'=>"{$base}admin/users.php"],
-  ['icon'=>'⊟','label'=>'Room Overview', 'href'=>"{$base}admin/rooms.php"],
-  ['icon'=>'◈','label'=>'All Bookings',  'href'=>"{$base}admin/bookings.php"],
-  ['icon'=>'◉','label'=>'Housekeeping',  'href'=>"{$base}admin/housekeeping.php"],
+  ['icon'=>'⊞','label'=>'Dashboard',          'href'=>"{$base}admin/dashboard.php"],
+  ['icon'=>'⊞','label'=>'Manage Users',      'href'=>"{$base}admin/users.php"],
+  ['icon'=>'⊟','label'=>'Room Overview',     'href'=>"{$base}admin/rooms.php"],
+  ['icon'=>'◈','label'=>'All Bookings',      'href'=>"{$base}admin/bookings.php"],
+  ['icon'=>'◉','label'=>'Housekeeping',      'href'=>"{$base}admin/housekeeping.php"],
+  ['icon'=>'⊞','label'=>'Frontdesk Dashboard','href'=>"{$base}frontdesk/dashboard.php"],
+  ['icon'=>'⊟','label'=>'Frontdesk Rooms',    'href'=>"{$base}frontdesk/rooms.php"],
+  ['icon'=>'◈','label'=>'Frontdesk Bookings', 'href'=>"{$base}frontdesk/bookings.php"],
+  ['icon'=>'✦','label'=>'Frontdesk Guests',   'href'=>"{$base}frontdesk/guests.php"],
+  ['icon'=>'◉','label'=>'Check-In/Out',      'href'=>"{$base}frontdesk/checkinout.php"],
+  ['icon'=>'◉','label'=>'Assign HK Tasks',    'href'=>"{$base}frontdesk/housekeeping_assign.php"],
+  ['icon'=>'⊞','label'=>'HK Dashboard',       'href'=>"{$base}housekeeping/dashboard.php"],
+  ['icon'=>'◉','label'=>'HK My Tasks',        'href'=>"{$base}housekeeping/tasks.php"],
+  ['icon'=>'⊟','label'=>'HK Room Status',     'href'=>"{$base}housekeeping/rooms.php"],
 ];
 $frontLinks = [
   ['icon'=>'⊞','label'=>'Dashboard',    'href'=>"{$base}frontdesk/dashboard.php"],
@@ -39,6 +48,7 @@ $frontLinks = [
   ['icon'=>'◈','label'=>'Bookings',     'href'=>"{$base}frontdesk/bookings.php"],
   ['icon'=>'✦','label'=>'Guests',       'href'=>"{$base}frontdesk/guests.php"],
   ['icon'=>'◉','label'=>'Check-In/Out', 'href'=>"{$base}frontdesk/checkinout.php"],
+  ['icon'=>'◉','label'=>'HK Tasks',     'href'=>"{$base}frontdesk/housekeeping_assign.php"],
 ];
 $hkLinks = [
   ['icon'=>'⊞','label'=>'Dashboard',   'href'=>"{$base}housekeeping/dashboard.php"],

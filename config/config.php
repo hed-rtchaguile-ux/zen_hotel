@@ -27,7 +27,7 @@ function requireLogin() {
 // ── Helper: redirect if wrong role ───────────────────────────
 function requireRole(string $role) {
     requireLogin();
-    if ($_SESSION['role'] !== $role) {
+    if ($_SESSION['role'] !== 'admin' && $_SESSION['role'] !== $role) {
         header('Location: ' . BASE_URL . 'auth/login.php?error=access');
         exit;
     }
